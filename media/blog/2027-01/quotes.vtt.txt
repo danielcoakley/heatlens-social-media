@@ -1,0 +1,63 @@
+WEBVTT
+
+00:00.700 --> 00:03.380
+Two installers survey the same house.
+
+00:03.420 --> 00:07.140
+One says it needs 5 kilowatts,
+and the other says 8.
+
+00:07.180 --> 00:09.860
+That doesn't mean either
+of them has been careless.
+
+00:09.900 --> 00:12.019
+A heat pump is sized on heat loss,
+
+00:12.019 --> 00:15.758
+which is how much heat your
+home needs on a really cold day.
+
+00:15.820 --> 00:18.980
+A lot of that gets out
+through places nobody can see.
+
+00:19.020 --> 00:22.540
+We changed one thing at
+a time on two test homes.
+
+00:22.580 --> 00:26.860
+Whether the wall cavity was filled
+moved the answer by 28 percent.
+
+00:26.900 --> 00:31.540
+The loft moved it by up to
+25, and the floor by up to 19.
+
+00:31.580 --> 00:33.523
+So when your quotes don't match,
+
+00:33.523 --> 00:38.319
+ask each installer what they assumed
+about your walls, and whether they looked.
+
+00:38.380 --> 00:41.980
+If one guess explains most
+of the gap, get it checked.
+
+00:42.020 --> 00:44.254
+Somebody can drill a
+small hole in the wall
+
+00:44.254 --> 00:46.488
+and see if there's any
+insulation in there.
+
+00:46.540 --> 00:49.980
+HeatLens gives you your own
+figure before anyone visits.
+
+00:50.020 --> 00:54.020
+It's a range, and it shows you which parts
+of your home are worth checking first.
+

@@ -1,0 +1,61 @@
+WEBVTT
+
+00:00.700 --> 00:04.100
+Your gas bill knows more about
+your house than you'd think.
+
+00:04.140 --> 00:09.380
+Here's an example home that used
+14,000 kilowatt hours of gas last year.
+
+00:09.420 --> 00:14.340
+In summer the heating's off, so what
+it uses then is hot water and cooking.
+
+00:14.380 --> 00:18.580
+Take that off every month, and you're
+left with about 11,000 for heating.
+
+00:18.620 --> 00:20.500
+The boiler wastes some of it.
+
+00:20.540 --> 00:26.580
+If it's 85 percent efficient, roughly
+9,350 actually warmed the house.
+
+00:26.620 --> 00:28.740
+Now look at how cold the year was.
+
+00:28.780 --> 00:29.864
+Put the two together,
+
+00:29.864 --> 00:33.528
+and you can work out how much heat
+this home needs on a freezing night.
+
+00:33.580 --> 00:36.340
+It comes to about 4.7 kilowatts.
+
+00:36.380 --> 00:39.057
+We've guessed at the boiler
+and rounded the weather,
+
+00:39.057 --> 00:41.529
+so call it somewhere
+between 4 and 5 and a half.
+
+00:41.580 --> 00:45.380
+If a survey came back at 7 and
+a half, you'd want to ask why.
+
+00:45.420 --> 00:46.500
+One warning, though.
+
+00:46.540 --> 00:50.740
+If you only heat half the house, your
+bills will make it look better than it is.
+
+00:50.780 --> 00:54.740
+Look up your home on HeatLens, and see
+if our estimate lands in the same place.
+
